@@ -98,22 +98,15 @@ const FORM_TOKEN = '355e157130ec54d442f39a7efb6910a97e25e768ccda713e';
   });
 })();
 
-/* Exact-look pass: scroll-back header + carousels (testimonials, blog summary). */
+/* Sticky transparent header (darkens on scroll) + carousels. */
 (function () {
   var header = document.querySelector('.site-header');
-  var lastY = window.scrollY;
   if (header) {
-    window.addEventListener('scroll', function () {
-      var y = window.scrollY;
-      if (y > 160 && y > lastY + 4) {
-        header.classList.add('header-hidden');
-        header.style.marginBottom = (-header.offsetHeight) + 'px';
-      } else if (y < lastY - 4 || y <= 160) {
-        header.classList.remove('header-hidden');
-        header.style.marginBottom = '';
-      }
-      lastY = y;
-    }, { passive: true });
+    var onScroll = function () {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
   }
   document.querySelectorAll('[data-carousel]').forEach(function (root) {
     var track = root.querySelector('.carousel-track');
@@ -128,7 +121,7 @@ const FORM_TOKEN = '355e157130ec54d442f39a7efb6910a97e25e768ccda713e';
       idx = n > max ? 0 : (n < 0 ? max : n);
       var slide = track.children[0];
       if (!slide) return;
-      var step = slide.getBoundingClientRect().width + 20;
+      var step = slide.getBoundingClientRect().width + 24;
       track.style.transform = 'translateX(' + (-idx * step) + 'px)';
     }
     var prev = root.querySelector('[data-carousel-prev]') || root.parentElement.querySelector('[data-carousel-prev]');
