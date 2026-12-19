@@ -817,3 +817,135 @@ form.judy-form .btn[type=submit]{padding:.68rem 1.7rem;font-size:1.02rem;margin-
  .form-img-bottom{height:480px}
  .contact-img{height:680px}
 }
+
+/* ===== Fix round 5 Dec 19 2026: 1920px side-by-side, fluid FE values ===== */
+/* FE line mapping: source areas use lines 2..26 inside the gutters.
+   Zero-width gutter tracks make inline grid-column:a/b land on source columns. */
+.fe{grid-template-columns:0 repeat(24,1fr) 0}
+.logos{grid-template-columns:0 repeat(24,1fr) 0;grid-auto-rows:2.02vw}
+/* Header: shorter bar, source type scale; CTA selector beats .main-nav a */
+.header-inner{padding:14px var(--gutter) 16px;gap:22px}
+.logo-name{font-size:2rem;line-height:1.2}
+.logo-sub{font-size:1rem;margin-top:1px}
+.main-nav{gap:1.15vw;align-items:center}
+.main-nav a{font-size:1.1rem}
+.main-nav a.header-cta{font-size:1.45rem;line-height:1.2;margin-left:1.6vw;
+ padding:.15rem 0;transform:translateY(7px);text-decoration:underline;
+ text-underline-offset:6px;text-decoration-thickness:1px}
+/* Newsletter: source areas 5/17 heading, 5/18 form; larger heading, normal labels */
+.footer-newsletter h1{grid-column:5/17 !important;font-size:clamp(42px,3.65vw,70px);
+ line-height:1.25;margin-bottom:38px}
+.footer-newsletter form{grid-column:5/18 !important}
+.footer-newsletter .field label,.footer-newsletter .name-row label{font-weight:400}
+.footer-newsletter form .btn[type=submit]{width:min(430px,72%);padding:.72rem 3.6rem;
+ font-size:1.3rem;margin-top:14px}
+/* Footer: source logo column, small REBNY, white-box Equal Housing,
+   wider contact panel, one-line address, five socials in one row */
+.footer-legal{padding:calc(3.6vw + 18px) 0 64px}
+.footer-legal .fe{row-gap:22px}
+.footer-legal .fe>*:nth-child(1){grid-column:3/9 !important}
+.footer-legal .fe>*:nth-child(2){grid-column:3/16 !important}
+.footer-legal .footer-logos{grid-column:17/20 !important;padding:6px 0 0}
+.footer-legal .fe>*:nth-child(4){grid-column:19/26 !important}
+.legal-text{padding:32px 36px;font-size:.95rem;line-height:1.85}
+.footer-logos img{width:68%;height:auto;background:transparent;margin:0 auto 30px}
+.footer-logos img:last-child{width:92%;height:auto;background:#fff;margin:0 auto}
+.footer-contact{padding:28px 30px}
+.footer-contact p{font-size:.98rem;white-space:normal}
+.socials{width:auto;margin:26px auto 0;justify-content:center;gap:8px;flex-wrap:nowrap}
+.socials a{width:34px;height:34px;flex:none}
+.socials a svg{width:16px;height:16px}
+/* Hero: source shape cols9/19, 15-row section, larger type and Subscribe */
+body:not(.no-header) main>section.hero:first-child{padding-top:calc(3.2vw + 18px)}
+.hero{min-height:calc(34vw + 40px);padding-bottom:calc(2.6vw + 20px)}
+.hero-content{width:min(calc(39.2vw),94vw)}
+.hero-box{min-height:calc(20.2vw);display:flex;align-items:center;justify-content:center;
+ padding:calc(1.6vw + 12px) calc(1.2vw + 10px)}
+.hero-box h2{font-size:clamp(54px,5.9vw,114px);line-height:1.22}
+.hero .btn{margin-top:calc(1.6vw + 10px);
+ padding:clamp(18px,1.25vw,24px) clamp(54px,4.5vw,86px);
+ font-size:clamp(20px,1.35vw,26px)}
+/* Home intro: source text cols4/14, image cols15/25 rows2/16 */
+.home-bio .bio-text{grid-column:4/14 !important}
+.bio-text h3{font-size:clamp(30px,2vw,38px);line-height:1.4;max-width:none}
+.bio-text p{font-size:clamp(18px,1.15vw,22px);line-height:1.85}
+.bio-img{height:calc(14*2.02vw);object-position:center 26%}
+.bio-cta{width:54%;margin-top:20px}
+.bio-cta .btn{padding:1.18rem 1.3rem;font-size:1.32rem}
+/* As seen in / press */
+.as-seen-title{font-size:clamp(40px,2.5vw,50px)}
+.press-head h1{font-size:clamp(48px,3.4vw,66px)}
+.press-head p{font-size:clamp(20px,1.25vw,24px);line-height:1.85}
+.press-images .btn-wide{width:min(470px,100%);padding:1.22rem 1.3rem;font-size:1.4rem}
+/* Testimonials: smaller darker arrow circles, larger quote type */
+.testimonial h2{font-size:clamp(26px,1.65vw,32px);line-height:1.5}
+.testimonials-sec .carousel-arrows button{width:58px;height:58px;background:#8f8d88}
+.testimonials-sec .carousel-arrows button:hover{background:#7c7a75}
+.testimonials-sec .carousel-arrows svg{width:38px;height:17px}
+/* Blog summary: narrower cards, larger titles and Read more */
+.featured-row{width:80%}
+.summary-carousel{width:80% !important}
+.summary-carousel .blog-card h3{font-size:1.38rem}
+.thoughts-sec .btn-wide{width:min(440px,100%);padding:1.22rem 1.3rem;
+ font-size:1.42rem;margin-top:52px}
+/* Instagram: source cols7/22 proportion, 3/4 tiles, larger See more */
+.ig-grid{width:71.5%;gap:12px}
+.ig-grid img{aspect-ratio:3/4}
+.ig-sec .btn{padding:1.22rem 4rem;font-size:1.4rem;margin-top:48px}
+/* About: restored heading gap, source columns, fluid portrait crops */
+.about-title{margin:0 0 calc(3.5vw)}
+.about-sec .fe{row-gap:calc(2.8vw + 18px)}
+.about-text .large{font-size:clamp(19px,1.12vw,21.5px);line-height:1.85}
+.about-img-top{height:calc(17*2.02vw);aspect-ratio:8/8.5;object-fit:cover;
+ object-position:center 26%}
+.about-img-bottom{height:calc(18*2.02vw);aspect-ratio:8/9;object-fit:cover;
+ object-position:center 30%}
+/* Form pages: source image/form columns, explicit tall portrait crops.
+   Sellers top file 1500x2250, bottom 1500x1000; buyers 1500x1875/2250;
+   contact 1333x1667. Aspect-ratio boxes keep sky in frame at both widths. */
+.form-page-sec{padding-top:calc(3vw + 22px)}
+.form-images{gap:calc(1vw + 8px)}
+.form-img-top{height:auto;aspect-ratio:3/5;object-fit:cover;object-position:center 6%}
+.form-img-bottom{height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 18%}
+.contact-img{height:auto;aspect-ratio:4/5.4;object-fit:cover;object-position:center 22%}
+.form-col h2{font-size:clamp(38px,2.5vw,50px);margin-bottom:20px}
+.form-col .large{font-size:clamp(19px,1.15vw,22px)}
+form.judy-form .field{margin-bottom:34px}
+form.judy-form .field label,form.judy-form .field legend{font-size:1.12rem;
+ font-weight:400;margin-bottom:10px}
+form.judy-form input[type=text],form.judy-form input[type=email],
+form.judy-form input[type=tel],form.judy-form textarea,form.judy-form select{
+ padding:14px 0;font-size:1.1rem}
+/* Chips: constrain row so sellers wraps 3+1; smaller, normal weight */
+.choices{max-width:640px;gap:10px}
+.choice{padding:7px 16px;font-size:.98rem;font-weight:400;line-height:1.55}
+form.judy-form .btn[type=submit]{padding:1.05rem 2.6rem;font-size:1.3rem;margin-top:16px}
+.footer-newsletter form .btn[type=submit]{padding:.72rem 3.6rem;font-size:1.3rem}
+@media(max-width:1100px){
+ .main-nav{gap:14px}
+ .main-nav a{font-size:1rem}
+ .main-nav a.header-cta{font-size:1.25rem;margin-left:10px}
+ .ig-grid{width:82%}
+ .featured-row,.summary-carousel{width:90% !important}
+}
+@media(max-width:767px){
+ .fe{grid-template-columns:repeat(8,1fr)}
+ .fe>*{grid-column:1/-1 !important;grid-row:auto !important}
+ .logos{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+ .header-inner{padding:16px 6vw 18px}
+ .logo-name{font-size:1.5rem}
+ .main-nav a.header-cta{transform:none;margin-left:0}
+ .hero{min-height:640px}
+ .hero-content{width:94vw}
+ .hero-box{min-height:0}
+ .bio-img{height:340px}
+ .footer-legal .fe>*{grid-column:1/-1 !important}
+ .footer-logos img{width:180px}
+ .footer-logos img:last-child{width:170px}
+ .socials{justify-content:flex-start}
+ .about-img-top,.about-img-bottom{height:520px;aspect-ratio:auto}
+ .form-img-top{aspect-ratio:3/4}
+ .form-img-bottom{aspect-ratio:3/2}
+ .contact-img{aspect-ratio:4/5}
+ .choices{max-width:none}
+}
