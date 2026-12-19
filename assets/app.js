@@ -131,8 +131,8 @@ const FORM_TOKEN = '355e157130ec54d442f39a7efb6910a97e25e768ccda713e';
       var step = slide.getBoundingClientRect().width + 20;
       track.style.transform = 'translateX(' + (-idx * step) + 'px)';
     }
-    var prev = root.querySelector('[data-carousel-prev]');
-    var next = root.querySelector('[data-carousel-next]');
+    var prev = root.querySelector('[data-carousel-prev]') || root.parentElement.querySelector('[data-carousel-prev]');
+    var next = root.querySelector('[data-carousel-next]') || root.parentElement.querySelector('[data-carousel-next]');
     if (prev) prev.addEventListener('click', function () { go(idx - 1); });
     if (next) next.addEventListener('click', function () { go(idx + 1); });
     window.addEventListener('resize', function () { go(idx); });
