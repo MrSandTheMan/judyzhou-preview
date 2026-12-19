@@ -1370,3 +1370,187 @@ form.judy-form .btn[type=submit]{height:calc(2.7vw + 12px);
  form.judy-form .btn[type=submit]{height:48px}
  .bio-cta .btn{height:52px}
 }
+
+/* ===== Fix round 8 Dec 19 2026: eighth 1920x901 side-by-side ===== */
+/* Header: shorter bar, narrower subline, nav left/looser/larger,
+   CTA text lighter/shorter, underline narrower */
+.header-inner{padding:calc(.28vw + 4px) var(--gutter) calc(.3vw + 4px)}
+.logo-name{font-size:calc(.85vw + 18.5px);line-height:1.1}
+.logo-sub{font-size:calc(.32vw + 8.3px);line-height:1.15}
+.main-nav{gap:1.55vw}
+.main-nav a{font-size:calc(.34vw + 12.5px)}
+.main-nav a.header-cta{font-size:calc(.48vw + 11px);font-weight:400;
+ margin-left:.9vw;padding:.12rem 0 .25rem}
+.main-nav a.header-cta::after{left:calc(-.55vw);right:calc(-.55vw)}
+
+/* Newsletter: smaller heading/labels/button, taller section,
+   portrait smaller and shifted right */
+.footer-newsletter{background-size:110% auto;background-position:100% -30px;
+ padding-top:calc(6.2vw + 30px);padding-bottom:calc(4.6vw + 24px)}
+.footer-newsletter h1{font-size:calc(2.9vw + 4.5px);margin-bottom:26px}
+.footer-newsletter form.judy-form .field label,
+.footer-newsletter form.judy-form .name-row label{font-size:calc(.34vw + 7px)}
+.footer-newsletter form input[type=text],
+.footer-newsletter form input[type=email]{font-size:calc(.36vw + 7px)}
+.footer-newsletter form .btn[type=submit]{width:calc(5vw + 24px);
+ height:calc(1.9vw + 10.5px);min-width:0;
+ font-size:calc(.32vw + 11px);margin-top:16px}
+
+/* Footer: taller overall, smaller YJZ, white REBNY box at original size,
+   wider legal panel with small 3-line type, larger Equal Housing,
+   shorter contact panel, Fair Housing upper-right, socials smaller/lower */
+.footer-legal{padding:calc(5.6vw + 30px) 0 calc(4.8vw + 26px)}
+.yjz{font-size:calc(2.1vw + 12px);line-height:1.05}
+.footer-legal .fe>*:nth-child(2){grid-column:3/18 !important}
+.legal-text{min-height:0;padding:calc(1.3vw + 8px) calc(1.5vw + 8px);
+ font-size:calc(.34vw + 5.5px);line-height:1.9}
+.footer-legal .footer-logos{grid-column:18/21 !important;padding-top:calc(1.2vw + 6px)}
+.footer-logos img:first-child{width:min(217px,11.3vw);height:calc(3.1vw + 14px);
+ background:#fff;object-fit:contain;padding:4px 6px;margin:0 auto calc(2.2vw + 10px)}
+.footer-logos img:last-child{width:min(217px,11.3vw);height:auto;
+ background:#fff;padding:0;margin:0 auto}
+.footer-legal .fe>*:nth-child(4){grid-column:21/26 !important;
+ margin-left:0;margin-top:calc(.4vw + 4px)}
+.footer-legal .center{text-align:right;margin:0 0 calc(.9vw + 8px)}
+.footer-legal .center a{font-size:calc(.4vw + 9px)}
+.footer-contact{min-height:calc(8vw + 70px);
+ padding:calc(1.1vw + 6px) calc(1vw + 6px)}
+.footer-contact p{font-size:calc(.34vw + 7px);line-height:1.65;margin-bottom:.5em}
+.socials{margin:calc(6.5vw + 20px) 0 0 auto;gap:8px}
+.socials a{width:calc(.9vw + 8px);height:calc(.9vw + 8px)}
+.socials a svg{width:calc(.45vw + 4px);height:calc(.45vw + 4px)}
+
+/* HOME hero: shorter section, much larger tighter type, darker overlay,
+   smaller/higher Subscribe and Fair Housing */
+body:not(.no-header) main>section.hero:first-child{padding-top:calc(2vw + 12px)}
+.hero{min-height:calc(36vw + 40px);padding-bottom:calc(2.2vw + 14px)}
+.hero .bg-overlay{background:rgba(0,0,0,.62) !important}
+.hero-box{min-height:calc(21.8vw + 44px);padding:calc(1.2vw + 8px) calc(1.3vw + 8px)}
+.hero-box h2{font-size:calc(6.4vw + 12px);line-height:1.02}
+.hero-box h2 .hero-line-mid{font-size:.62em;line-height:1.12}
+.hero .btn{width:calc(11.8vw + 42px);height:calc(2.1vw + 12px);
+ font-size:calc(.5vw + 13px);margin-top:6px}
+.hero .fair{margin-top:14px;font-size:calc(.42vw + 10px)}
+
+/* Home intro: narrower text column, smaller body, photo aligned with
+   heading (no column overlap), larger photo, button to original size */
+.home-bio .fe{align-items:start}
+.home-bio .bio-text{grid-column:4/15 !important;grid-row:1;padding-right:0}
+.bio-text h3{font-size:calc(1.28vw + 9.5px);line-height:1.38}
+.bio-text p{font-size:calc(.55vw + 6px);line-height:1.92}
+.bio-img{grid-row:1;width:calc(100% + 1.2vw);max-width:none;margin-left:0;
+ height:calc(25.5vw + 62px);object-position:center 26%}
+.bio-cta .btn{width:calc(16.8vw + 52px);height:calc(3.1vw + 15px);
+ font-size:calc(.62vw + 11px)}
+
+/* As seen in: compressed band, smaller heading, gap above logo rows */
+.as-seen{padding-top:calc(1.8vw + 14px);padding-bottom:calc(1.6vw + 20px)}
+.logos{grid-auto-rows:1.9vw}
+.as-seen-title{grid-area:1/11/3/17;font-size:calc(2.2vw + 8px);margin-top:0}
+
+/* Press: smaller heading, one-line paragraph, Explore gap restored */
+.press-head .fe>div{grid-column:3/25 !important}
+.press-head h1{font-size:calc(2.55vw + 9px)}
+.press-head p{font-size:calc(.5vw + 6px);line-height:1.7;padding:0}
+.press-images .btn-wide{width:calc(20.2vw + 52px);height:calc(3.3vw + 14px)}
+.press-images .btn{margin-top:calc(4.2vw + 26px) !important}
+
+/* Testimonials: shorter cards, smaller type/leading, smaller arrows */
+.testimonial{padding:calc(.9vw + 6px) calc(1.05vw + 6px) calc(.7vw + 6px)}
+.testimonial h2{font-size:calc(1.15vw + 5px);line-height:1.52}
+.testimonial .who{margin-top:14px}
+.testimonials-sec .carousel-arrows button{width:calc(1.9vw + 10px);
+ height:calc(1.9vw + 10px)}
+.testimonials-sec .carousel-arrows svg{width:calc(.9vw + 6px)}
+
+/* Blog summary: smaller heading/titles, finer chevrons further left,
+   date closer to title, Read more to size with small gap */
+.thoughts-sec h1{font-size:calc(2.45vw + 14px)}
+.featured-row{width:78%}
+.summary-carousel .blog-card h3{font-size:1.12rem;margin-bottom:2px}
+.summary-carousel .blog-card .date{margin:0}
+.thoughts-sec .carousel-arrows svg{width:18px;height:18px;stroke-width:.3}
+.thoughts-sec .btn-wide{width:calc(20.4vw + 52px);height:calc(2.9vw + 13px);
+ margin-top:8px}
+
+/* Instagram: smaller heading, slightly larger tiles, deeper black below */
+.ig-sec{padding-bottom:calc(5.2vw + 28px)}
+.ig-sec h1{font-size:calc(2.6vw + 10px)}
+.ig-grid{width:63.5%;transform:none}
+.ig-grid img{aspect-ratio:.665/1}
+.ig-sec .btn{transform:none}
+
+/* ABOUT: portrait gap/height/crop, smaller looser text, second portrait
+   shorter with smaller gap, right column narrower and shifted right */
+.about-sec .fe{row-gap:calc(2.2vw + 14px)}
+.about-img-top{margin-top:calc(-9.6vw - 10px);height:calc(41vw + 26px);
+ object-position:center 34%}
+.about-sec .fe>.about-text:nth-child(3){margin-top:-18px}
+.about-text .large{font-size:calc(.62vw + 6px);line-height:2.15}
+.about-img-bottom{height:calc(41.5vw + 34px);margin-top:-20px}
+.about-sec .fe>.about-text:last-child{grid-column:15/23 !important;
+ margin-left:.8vw;width:calc(100% - .8vw)}
+
+/* FORM PAGES: section raised, smaller heading/labels/placeholder,
+   tighter field pitch, shorter textarea, small single-row seller chips,
+   white Submit at original size */
+body:not(.no-header) main>section.form-page-sec:first-child{
+ padding-top:calc(6.3vw + 12px)}
+.form-col h2{font-size:calc(2.45vw + 8px);margin-bottom:calc(.7vw + 6px)}
+.form-col .large{font-size:calc(.58vw + 6.5px);line-height:1.6}
+form.judy-form .field{margin-bottom:calc(.85vw + 8px)}
+form.judy-form .field label,form.judy-form .field legend,
+form.judy-form .name-row label{font-size:calc(.42vw + 6px)}
+form.judy-form input[type=text],form.judy-form input[type=email],
+form.judy-form input[type=tel],form.judy-form textarea,form.judy-form select{
+ font-size:calc(.42vw + 6px);padding:6px 0}
+form.judy-form textarea{height:calc(3.4vw + 10px);min-height:calc(3.4vw + 10px)}
+.choice{padding:2px 8px;font-size:calc(.28vw + 4.5px);line-height:1.3}
+.choices{gap:6px}
+form[data-form-type="seller-inquiry"] .choices{flex-wrap:nowrap}
+.form-page-sec form.judy-form .btn[type=submit]{height:calc(2vw + 10px);
+ min-width:calc(3.4vw + 28px);padding:0 calc(1vw + 6px);
+ font-size:calc(.48vw + 10px);background:#fff;color:#000;border:1px solid #fff}
+.footer-newsletter form .btn[type=submit]{height:calc(1.9vw + 10.5px);
+ min-width:0;padding:0;font-size:calc(.32vw + 11px)}
+/* Sellers image zoomed in further to original framing */
+.form-page-sec:has(form[data-form-type="seller-inquiry"]) .form-img-top{
+ object-view-box:inset(16% 22% 24% 22%)}
+/* Contact block raised: ~105 black above Email line, smaller type */
+.contact-lines-sec{padding-top:calc(5vw + 10px)}
+.contact-lines h4,.contact-lines p.large{font-size:calc(.5vw + 9px);line-height:1.8}
+
+@media(max-width:767px){
+ .header-inner{padding:16px 6vw 18px}
+ .logo-name{font-size:1.5rem}
+ .logo-sub{font-size:.95rem}
+ .main-nav a{font-size:1rem}
+ .footer-newsletter{background-size:cover;background-position:72% 12%;
+  padding-top:64px;padding-bottom:56px}
+ .footer-newsletter h1{font-size:clamp(30px,8vw,44px)}
+ .footer-legal .fe>*:nth-child(2),.footer-legal .footer-logos,
+ .footer-legal .fe>*:nth-child(4){grid-column:1/-1 !important}
+ .footer-logos img:first-child{width:217px;height:74px}
+ .footer-logos img:last-child{width:217px}
+ .footer-legal .center{text-align:left}
+ .socials{margin-top:28px}
+ .socials a{width:34px;height:34px}
+ .hero{min-height:640px}
+ .hero-box{min-height:0}
+ .hero-box h2{font-size:clamp(40px,11vw,58px)}
+ .home-bio .bio-text{grid-column:1/-1 !important}
+ .bio-img{width:100%;height:380px}
+ .featured-row{width:94%}
+ .ig-grid{width:100%}
+ .about-img-top{margin-top:0;height:560px}
+ .about-img-bottom{height:600px;margin-top:0}
+ .about-sec .fe>.about-text:nth-child(3){margin-top:0}
+ .about-sec .fe>.about-text:last-child{grid-column:1/-1 !important;
+  margin-left:0;width:100%}
+ body:not(.no-header) main>section.form-page-sec:first-child{padding-top:48px}
+ form[data-form-type="seller-inquiry"] .choices{flex-wrap:wrap}
+ .choice{padding:6px 12px;font-size:.85rem}
+ form.judy-form textarea{height:120px;min-height:120px}
+ .form-page-sec form.judy-form .btn[type=submit]{height:48px}
+ .contact-lines-sec{padding-top:34vh}
+}
