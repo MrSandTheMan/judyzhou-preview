@@ -973,7 +973,7 @@ section{padding:calc(4.2vw + 18px) 0}
 .field .req{font-size:1em;opacity:1;color:inherit}
 
 /* Header: ~97px at 1920, larger logo/nav, nav starts left with wider gaps */
-.header-inner{padding:calc(.55vw + 7px) var(--gutter) calc(.6vw + 7px);gap:calc(1.1vw + 8px)}
+.header-inner{padding:calc(.45vw + 6px) var(--gutter) calc(.5vw + 6px);gap:calc(1.1vw + 8px)}
 .logo-name{font-size:calc(.9vw + 18px);line-height:1.18}
 .logo-sub{font-size:calc(.45vw + 9px);line-height:1.25;margin-top:2px}
 .main-nav{gap:1.55vw}
@@ -1121,7 +1121,7 @@ form.judy-form input[type=tel],form.judy-form textarea,form.judy-form select{
  padding:16px 0;font-size:calc(.55vw + 8px)}
 form.judy-form textarea{height:calc(7.6vw + 22px);min-height:calc(7.6vw + 22px)}
 /* Seller chips constrained to 2+2 rows */
-form[data-form-type="seller-inquiry"] .choices{max-width:calc(24.5vw + 36px);gap:11px}
+form[data-form-type="seller-inquiry"] .choices{max-width:calc(26vw + 36px);gap:11px}
 .choice{padding:calc(.35vw + 4px) calc(.65vw + 6px);
  font-size:calc(.35vw + 11px);font-weight:400}
 form.judy-form .btn[type=submit]{height:calc(3.7vw + 17px);
@@ -1168,4 +1168,10 @@ form.judy-form .btn[type=submit]{height:calc(3.7vw + 17px);
  .contact-img{aspect-ratio:4/5}
  form[data-form-type="seller-inquiry"] .choices{max-width:none}
  .contact-lines-sec{padding-top:34vh}
+}
+
+/* Round 6 QA blockers: mobile grid reset for round-6 !important columns */
+@media(max-width:767px){
+ .home-bio .bio-text,.footer-legal .fe>*:nth-child(2),
+ .footer-legal .fe>*:nth-child(4){grid-column:1/-1 !important}
 }
