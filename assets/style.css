@@ -1362,3 +1362,11 @@ form.judy-form .btn[type=submit]{height:calc(2.7vw + 12px);
  body:not(.no-header) main>section.form-page-sec:first-child{padding-top:48px}
  .form-col{padding-top:0}
 }
+
+/* Round 7 QA blocker: mobile logos rows + tap-target heights */
+@media(max-width:767px){
+ .logos{grid-auto-rows:auto}
+ form.judy-form textarea{height:120px;min-height:120px}
+ form.judy-form .btn[type=submit]{height:48px}
+ .bio-cta .btn{height:52px}
+}
