@@ -1738,6 +1738,7 @@ body:not(.no-header) main>section.hero:first-child{padding-top:calc(2.6vw + 14px
    after "broker"; body measure held clear of the photo; Contact
    button pushed down to straddle the photo bottom */
 .home-bio .bio-text{grid-column:4/17 !important;position:relative;z-index:2;
+ margin-left:calc(-.65vw);
  min-height:calc(27.6vw + 62px);padding-bottom:0}
 .bio-text h3{font-size:calc(1.3vw + 9px)}
 .bio-text p{max-width:calc(100% - 6.5vw)}
@@ -1810,7 +1811,7 @@ body:not(.no-header) main>section.hero:first-child{padding-top:calc(2.6vw + 14px
  .hero{min-height:680px;padding-bottom:56px}
  .hero-box{margin-top:0}
  .home-bio .bio-text{grid-column:1/-1 !important;min-height:0;
-  padding-bottom:0}
+  margin-left:0;padding-bottom:0}
  .bio-text h3{font-size:1.5rem}
  .bio-text p{font-size:1.05rem;line-height:1.8;max-width:none}
  .bio-cta{margin-top:28px;padding-top:0}
