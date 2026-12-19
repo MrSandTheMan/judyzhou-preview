@@ -46,4 +46,4 @@
  .post-body .blog-cta{font-size:1.05rem;max-width:100%;box-sizing:border-box}
 }
 /* QA fix round: curved edge into newsletter footer */
-.blog-index,.blog-post{position:relative;overflow:hidden;padding-bottom:calc(6vw + 80px)}
+.blog-index,.blog-post{position:relative;overflow:hidden;padding-bottom:calc(2.4vw + 56px)}
