@@ -354,3 +354,12 @@ form.judy-form .btn[type=submit]{margin-top:16px;padding:1.15rem 1.3rem}
  .call-fab{right:18px;bottom:18px;width:54px;height:54px}
 }
 @media(max-width:600px){.carousel .slide{flex-basis:100%}}
+/* QA fix round: missing curves, header overlap, mobile newsletter grid */
+.store-section,.product-section{position:relative;overflow:hidden}
+.store-section{padding-bottom:calc(6vw + 80px)}
+.footer-newsletter form{max-width:none}
+@media(max-width:767px){
+ .footer-newsletter h1{grid-column:1/-1 !important;white-space:normal}
+ .footer-newsletter form{grid-column:1/-1 !important}
+ .footer-legal .fe>*{grid-column:1/-1 !important}
+}
