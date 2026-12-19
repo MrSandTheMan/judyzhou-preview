@@ -30,7 +30,7 @@ section>.wrap{position:relative;z-index:1}
 /* wavy section divider, 2vw tall, stroke set inline via color */
 .wavy{position:absolute;left:0;right:0;bottom:0;height:2vw;z-index:2;pointer-events:none}
 .wavy svg{width:100%;height:100%;display:block}
-/* buttons: primary font 1.25rem Helvetica 500, radius 6.4px, padding 1rem 1.3rem */
+/* buttons: primary font 1.25rem Helvetica 500, square, padding 1rem 1.3rem */
 .btn{display:inline-block;font-family:"Helvetica Neue",Arial,sans-serif;font-size:1.25rem;font-weight:500;letter-spacing:.02em;line-height:1.2;padding:1rem 1.3rem;border-radius:0;text-decoration:none;border:1px solid transparent;cursor:pointer;text-align:center;transition:opacity .2s}
 .btn:hover{opacity:.85}
 .btn-primary{background:#000;color:#fff}
