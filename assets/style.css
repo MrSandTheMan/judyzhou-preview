@@ -1716,3 +1716,133 @@ form.judy-form textarea{height:calc(4.6vw + 18px);
  body:not(.no-header) main>section.hero:first-child{padding-top:56px}
  .hero{padding-bottom:56px}
 }
+
+/* ===== Fix round 10 Dec 19 2026: tenth 1920x901 side-by-side ===== */
+/* Shared footer: skyline fills ~one viewport at page bottom, legal box
+   inset ~7vw from the left edge (grid line 3 minus a hair) */
+.footer-legal{padding:calc(8.6vw + 40px) 0 calc(8vw + 40px)}
+.footer-legal .fe{row-gap:calc(1.8vw + 12px)}
+.footer-legal .fe>*:nth-child(2){grid-column:3/16 !important;
+ margin-left:calc(-.45vw)}
+.legal-text{min-height:calc(16vw + 40px)}
+.footer-legal .footer-logos{padding-top:calc(3vw + 16px)}
+.footer-logos img:first-child{margin:0 auto calc(5.4vw + 20px)}
+.socials{margin-top:calc(5vw + 24px)}
+
+/* HOME hero: shorter section, box/buttons raised ~35px at 1920 */
+body:not(.no-header) main>section.hero:first-child{padding-top:calc(2.6vw + 14px)}
+.hero{min-height:calc(37vw + 50px);padding-bottom:calc(2.2vw + 14px)}
+.hero-box{margin-top:0}
+
+/* Home intro: text inset to ~205px and wider so the heading breaks
+   after "broker"; body measure held clear of the photo; Contact
+   button pushed down to straddle the photo bottom */
+.home-bio .bio-text{grid-column:4/17 !important;position:relative;z-index:2;
+ min-height:calc(27.6vw + 62px);padding-bottom:0}
+.bio-text h3{font-size:calc(1.3vw + 9px)}
+.bio-text p{max-width:calc(100% - 6.5vw)}
+.bio-cta{margin-top:auto;padding-top:calc(1.4vw + 10px)}
+
+/* As seen in: taller band, both logo rows fully inside with clear
+   black space below the second row, above the bottom curve */
+.as-seen{padding-top:calc(1.6vw + 14px);padding-bottom:calc(4.2vw + 30px)}
+.logos{grid-auto-rows:1.9vw}
+
+/* Press intro: slightly narrower measure, smaller type */
+.press-head p{font-size:calc(.52vw + 6.5px);line-height:1.72;padding:0 4vw}
+
+/* Blog summary: titles small enough for one line each on the
+   first cards; dates and Read more rise with them */
+.summary-carousel .blog-card h3{font-size:calc(.3vw + 9.5px);line-height:1.35}
+
+/* Instagram: large full-white play triangles, darker See more */
+.ig-play{width:76px;height:76px;opacity:1}
+.ig-play svg{width:68px;height:68px;fill:#fff}
+.ig-sec .btn{background:#7a7873;color:#fff}
+
+/* ABOUT: first column inset/narrower with looser leading (more
+   lines, short final line); second column right edge pulled in
+   ~70px at 1920 with looser leading */
+.about-sec .fe>.about-text:nth-child(3){margin-left:0;width:100%;
+ padding-right:1.8vw}
+.about-text .large{font-size:calc(.64vw + 6.2px);line-height:2.35}
+.about-sec .fe>.about-text:last-child{grid-column:14/23 !important}
+.about-sec .fe>.about-text:last-child .large{line-height:2.2}
+.about-sec .fe>.about-text:last-child p{margin-bottom:1.6em}
+
+/* FORM PAGES (sellers pattern, buyers/contact too): large empty
+   gap between intro and Name, larger labels, tighter spacing
+   around textarea/question/chips/Submit, taller image showing
+   water, chips and Submit a touch narrower */
+.form-col form.judy-form{margin-top:calc(5.2vw + 10px)}
+.form-col form.judy-form .field{margin-bottom:calc(.9vw + 10px)}
+.form-col form.judy-form .field label,
+.form-col form.judy-form .field legend,
+.form-col form.judy-form .name-row label{
+ font-size:calc(.52vw + 7.5px);margin-bottom:6px}
+.form-col form.judy-form input[type=text],
+.form-col form.judy-form input[type=email],
+.form-col form.judy-form input[type=tel],
+.form-col form.judy-form textarea,
+.form-col form.judy-form select{
+ font-size:calc(.5vw + 7px);padding:8px 0}
+.form-col form.judy-form textarea{height:calc(3.6vw + 14px);
+ min-height:calc(3.6vw + 14px)}
+.form-col .choices{gap:5px}
+.form-col .choice{padding:2px 6px;font-size:calc(.26vw + 4.5px)}
+.form-col form.judy-form .btn[type=submit]{
+ min-width:calc(3vw + 24px);padding:0 calc(.8vw + 5px);margin-top:8px}
+.form-img-top{aspect-ratio:3/6.6}
+.form-img-bottom{aspect-ratio:4/3.9}
+.contact-img{aspect-ratio:4/6.8}
+.form-page-sec:has(form[data-form-type="seller-inquiry"]) .form-img-top{
+ aspect-ratio:3/7.1;object-position:center 18%;
+ object-view-box:inset(7% 10% 2% 10%)}
+
+@media(max-width:767px){
+ .footer-legal{padding:64px 0 56px}
+ .footer-legal .fe>*:nth-child(2){grid-column:1/-1 !important;margin-left:0}
+ .legal-text{min-height:0}
+ .footer-legal .footer-logos{padding-top:10px}
+ .footer-logos img:first-child{margin:0 auto 36px}
+ .socials{margin-top:28px}
+ body:not(.no-header) main>section.hero:first-child{padding-top:56px}
+ .hero{min-height:680px;padding-bottom:56px}
+ .hero-box{margin-top:0}
+ .home-bio .bio-text{grid-column:1/-1 !important;min-height:0;
+  padding-bottom:0}
+ .bio-text h3{font-size:1.5rem}
+ .bio-text p{font-size:1.05rem;line-height:1.8;max-width:none}
+ .bio-cta{margin-top:28px;padding-top:0}
+ .as-seen{padding-top:40px;padding-bottom:72px}
+ .logos{grid-auto-rows:auto}
+ .press-head p{font-size:1.05rem;padding:0}
+ .summary-carousel .blog-card h3{font-size:1.12rem}
+ .ig-play{width:56px;height:56px}
+ .ig-play svg{width:50px;height:50px}
+ .ig-sec .btn{width:min(360px,94vw);height:52px;font-size:1.05rem}
+ .about-sec .fe>.about-text:nth-child(3){padding-right:0}
+ .about-text .large{font-size:1.05rem;line-height:1.8}
+ .about-sec .fe>.about-text:last-child{grid-column:1/-1 !important}
+ .about-sec .fe>.about-text:last-child .large{line-height:1.8}
+ .form-col form.judy-form{margin-top:36px}
+ .form-col form.judy-form .field{margin-bottom:24px}
+ .form-col form.judy-form .field label,
+ .form-col form.judy-form .field legend,
+ .form-col form.judy-form .name-row label{font-size:1rem}
+ .form-col form.judy-form input[type=text],
+ .form-col form.judy-form input[type=email],
+ .form-col form.judy-form input[type=tel],
+ .form-col form.judy-form textarea,
+ .form-col form.judy-form select{font-size:1rem}
+ .form-col form.judy-form textarea{height:120px;min-height:120px}
+ .form-col .choices{gap:8px}
+ .form-col .choice{padding:6px 12px;font-size:.85rem}
+ .form-col form.judy-form .btn[type=submit]{height:48px;
+  min-width:120px;padding:0 24px}
+ .form-img-top{aspect-ratio:3/4}
+ .form-img-bottom{aspect-ratio:3/2}
+ .contact-img{aspect-ratio:4/5}
+ .form-page-sec:has(form[data-form-type="seller-inquiry"]) .form-img-top{
+  aspect-ratio:3/4;object-view-box:none}
+}
