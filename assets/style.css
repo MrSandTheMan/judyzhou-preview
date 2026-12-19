@@ -523,3 +523,180 @@ form.judy-form .btn[type=submit]:hover{background:var(--light)}
 .theme-white form.judy-form .btn[type=submit]{background:var(--accent);color:#fff;border-color:var(--accent)}
 @media(max-width:767px){.main-nav{z-index:60}}
 .landing-hero form.judy-form .btn[type=submit]{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* ===== Fix round 3 Dec 19 2026: source-truth geometry (FE grid areas,
+   row height = container*.0215 = 2.02vw, header gradient, theme buttons) ===== */
+/* Header: gradient white overlay, black text, source type sizes */
+.site-header{position:absolute;top:0;left:0;right:0;z-index:100;
+ background:linear-gradient(to bottom,rgba(255,255,255,.94) 0%,rgba(255,255,255,.72) 55%,rgba(255,255,255,0) 100%)}
+.site-header.scrolled{background:linear-gradient(to bottom,rgba(255,255,255,.94),rgba(255,255,255,.72))}
+.header-inner{padding:30px var(--gutter) 42px;align-items:center;gap:26px}
+.logo{color:#000}
+.logo-name{font-size:calc(1.2vw + 1rem);line-height:1.25}
+.logo-sub{font-size:1.1rem;color:#000;margin-top:3px}
+.main-nav{gap:1.3vw;padding-top:0}
+.main-nav a{color:#000;font-size:calc(.12vw + 1rem)}
+.main-nav a:hover{color:var(--accent)}
+.header-cta{color:#000;font-size:1.25rem;text-decoration:underline;
+ text-underline-offset:6px;text-decoration-thickness:1px;padding:.2rem 0;border:0}
+.header-cta:hover{color:var(--accent);background:transparent}
+.nav-toggle span{background:#000}
+body:not(.no-header) main>section:first-child{padding-top:158px}
+body:not(.no-header) main>article:first-child{padding-top:150px}
+body:not(.no-header) main>section.hero:first-child{padding-top:150px}
+main>section.blog-index{padding-top:158px}
+/* call button smaller, deeper blue (not in source HTML) */
+.call-fab{width:46px;height:46px;background:#2563a8;right:22px;bottom:22px}
+.call-fab svg{width:22px;height:22px}
+.call-fab:hover{background:#1d5290}
+/* Hero: 15 FE rows, box cols9-19 rows1-11, scaled-text line sizes */
+.hero{min-height:calc(15*2.02vw + 150px);padding-bottom:36px;align-items:flex-start}
+.hero-content{width:min(564px,92vw)}
+.hero-box{padding:34px 24px 30px}
+.hero-box h2{font-size:clamp(44px,4.6vw,72px);line-height:1.28}
+.hero-box h2 .hero-line-mid{font-size:.68em;line-height:1.5}
+.hero .btn{margin-top:30px;padding:1.15rem 2.6rem;font-size:1.25rem}
+.hero .fair{margin-top:20px;font-size:1.1rem}
+/* Home intro: text cols4-15, image cols15-25 rows2-16 landscape */
+.home-bio{padding-top:56px}
+.bio-text{padding:6px 0}
+.bio-text h3{max-width:600px}
+.bio-text p{font-size:1.1rem;line-height:1.8}
+.bio-img{height:calc(14*2.02vw);min-height:0;object-position:center 30%}
+.bio-cta{width:46%;margin-top:26px}
+.bio-cta .btn{display:block;width:100%;padding:1rem 1.3rem}
+/* As seen in: FE areas, heading italic over band, logos cover-fill boxes */
+.as-seen{padding-top:34px;padding-bottom:calc(2.4vw + 30px)}
+.logos{display:grid;grid-template-columns:repeat(24,1fr);grid-auto-rows:2.02vw;
+ column-gap:11px;row-gap:0;margin-top:0;align-items:stretch}
+.as-seen-title{grid-area:2/11/5/17;text-align:center;z-index:2;align-self:start;
+ font-size:calc(1.92vw + 1rem)}
+.logos img{width:100%;height:100%;object-fit:cover;padding:0;flex:none;background:#fff}
+.logos img.logo-lux{background:#000;padding:0}
+.logos img.logo-chron{padding:0}
+/* Press: text cols5-23, images inset 3vw, 6col x 14row, primary wide button */
+.press-head{padding-top:64px;padding-bottom:14px}
+.press-head p{font-size:1.2rem;line-height:1.8}
+.press-images{padding-top:8px}
+.press-grid{width:auto;margin-left:0}
+.press-grid img{aspect-ratio:5/6}
+.btn-wide{display:block;width:min(340px,100%);margin:44px auto 0;padding:1rem 1.3rem}
+.press-images .btn{margin-top:44px !important}
+/* Testimonials: equal-height cards (slides grid 1fr), long arrows, no circles */
+.testimonials-sec{padding-top:72px}
+.carousel-track{align-items:stretch}
+.carousel .slide{display:flex}
+.testimonial{min-height:0;height:100%}
+.testimonial .who{margin-top:auto;padding-top:26px}
+.testimonials-sec .carousel-arrows button{width:auto;height:auto;background:none;
+ border-radius:0;color:#fff;padding:10px 6px}
+.testimonials-sec .carousel-arrows button:hover{background:none;color:var(--light)}
+.testimonials-sec .carousel-arrows svg{width:64px;height:24px}
+/* Blog summary: Featured left + pager right, date below title, text read-more */
+.thoughts-sec{padding-top:72px}
+.featured-row{display:flex;justify-content:space-between;align-items:center;
+ width:calc(20/24*100%);margin:18px auto 30px}
+.featured-label{text-align:left;margin:0;font-size:.95rem}
+.thoughts-arrows{margin:0;gap:10px}
+.thoughts-sec .carousel-arrows button{width:34px;height:34px;background:none;color:#000}
+.thoughts-sec .carousel-arrows button:hover{background:none;color:var(--accent)}
+.thoughts-sec .carousel-arrows svg{width:20px;height:20px}
+.summary-carousel{width:calc(20/24*100%) !important}
+.summary-carousel .blog-card img{aspect-ratio:3/2}
+.summary-carousel .blog-card h3{margin-bottom:6px}
+.summary-carousel .blog-card .date{margin:0 0 8px}
+.readmore-link{display:inline-block;color:#000;text-decoration:none;font-size:.95rem;margin-top:2px}
+.readmore-link:hover{text-decoration:underline}
+/* Instagram: cols7-22 grid, standard-vertical tiles, play icons */
+.ig-sec{padding:72px 0 calc(2.4vw + 64px)}
+.ig-grid{width:calc(15/24*100%);margin-top:44px;gap:12px}
+.ig-grid img{aspect-ratio:3/4}
+.ig-play{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:50%;
+ background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;pointer-events:none}
+.ig-play svg{width:15px;height:15px;fill:#fff;margin-left:2px}
+/* Newsletter: shallow curve, heading/form cols5-17/18, Judy larger right */
+.footer-newsletter{padding-top:84px;padding-bottom:84px;margin-top:-16px;
+ border-top-left-radius:50% 16px;border-top-right-radius:50% 16px;
+ background-size:118% auto;background-position:88% 12%}
+.footer-newsletter h1{grid-column:5/17 !important;max-width:none;justify-self:stretch;
+ font-size:calc(2.4vw + 1rem);margin-bottom:40px}
+.footer-newsletter form{grid-column:5/18 !important;max-width:none;justify-self:stretch}
+.footer-newsletter .field label{font-size:1.05rem}
+.footer-newsletter .name-row label{font-size:.95rem}
+/* Footer legal: panel restored darker, source logo/social sizes */
+.footer-legal{margin-top:-16px;border-top-left-radius:50% 16px;border-top-right-radius:50% 16px;
+ min-height:0;padding:84px 0 72px}
+.footer-legal .bg-overlay{background:rgba(0,0,0,.35) !important}
+.legal-text{background:rgba(0,0,0,.72);padding:30px 34px;font-size:.9rem;line-height:1.8}
+.footer-contact{background:rgba(0,0,0,.7);padding:26px 28px}
+.footer-contact p{font-size:.9rem}
+.footer-legal .center a{font-size:1.1rem;color:#fff}
+.footer-logos{padding:8px 0 0}
+.footer-logos img{width:100%;height:calc(6*2.02vw);object-fit:contain;background:#fff;
+ margin:0 0 14px}
+.footer-logos img:last-child{width:100%;height:calc(6*2.02vw)}
+.socials{width:auto;margin:26px 0 0;justify-content:center;gap:8px}
+.socials a{width:32px;height:32px;background:transparent;border:2px solid #fff}
+.socials a svg{width:15px;height:15px;fill:#fff}
+.socials a:hover{background:#fff}.socials a:hover svg{fill:#000}
+/* About: source areas/heights, large text 1.2/1.8 */
+.about-sec{padding-top:158px !important}
+.about-title{margin:0 0 40px}
+.about-img-top{height:calc(17*2.02vw)}
+.about-img-bottom{height:calc(18*2.02vw)}
+.about-text .large{font-size:1.2rem;line-height:1.8}
+/* Form pages: images cols5-13 tall, form cols14-25, spacing, chip radios hidden */
+.form-page-sec{padding-top:158px;padding-bottom:30px}
+.form-img-top{height:calc(18*2.02vw);object-position:center 18%}
+.form-img-bottom{height:calc(9*2.02vw)}
+.contact-img{height:calc(15*2.02vw)}
+.form-col h2{font-size:calc(1.92vw + 1rem)}
+form.judy-form .field{margin-bottom:30px}
+form.judy-form .field label,form.judy-form .field legend{font-size:1.05rem;margin-bottom:8px}
+form.judy-form input[type=text],form.judy-form input[type=email],form.judy-form input[type=tel],
+form.judy-form textarea,form.judy-form select{padding:12px 0;font-size:1.05rem}
+form.judy-form textarea{min-height:190px}
+.choice{padding:10px 20px;font-size:1rem}
+.choice input{position:absolute;opacity:0;width:1px;height:1px}
+.choice{position:relative}
+.choice:has(input:focus-visible){outline:2px solid currentColor;outline-offset:2px}
+form.judy-form .btn[type=submit]{padding:1rem 2.4rem;font-size:1.25rem;margin-top:14px}
+.footer-newsletter form .btn[type=submit]{padding:.95rem 2.8rem;font-size:1.1rem}
+/* Contact lines: less empty black, h4 lightAccent, faint curve above */
+.contact-lines-sec{padding-top:34vh;padding-bottom:calc(2.4vw + 80px);position:relative}
+.contact-lines-sec::before{content:"";position:absolute;top:26px;left:-10%;width:120%;
+ height:64px;border-top:1px solid rgba(255,255,255,.4);border-radius:50%;pointer-events:none}
+.contact-lines h4{font-size:calc(.24vw + 1rem);color:var(--light);line-height:1.7}
+@media(max-width:900px){
+ .featured-row,.summary-carousel{width:94% !important}
+ .ig-grid{width:88%}
+ .footer-newsletter h1{grid-column:3/22 !important}
+ .footer-newsletter form{grid-column:3/22 !important}
+}
+@media(max-width:767px){
+ .header-inner{padding:20px 6vw 30px}
+ .logo-name{font-size:1.45rem}
+ .logo-sub{font-size:.95rem}
+ .main-nav{background:rgba(255,255,255,.97);padding:20px 6vw 28px}
+ .main-nav a{color:#000;font-size:1.05rem}
+ body:not(.no-header) main>section:first-child{padding-top:132px}
+ body:not(.no-header) main>section.hero:first-child{padding-top:126px}
+ .hero{min-height:calc(15*4.6vw + 126px)}
+ .hero-box h2{font-size:clamp(36px,10vw,52px)}
+ .bio-img{height:320px}
+ .bio-cta{width:100%}
+ .logos{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+ .logos>*{grid-area:auto !important}
+ .as-seen-title{grid-column:1/-1 !important}
+ .logos img{height:92px}
+ .ig-grid{width:100%}
+ .footer-newsletter{background-size:cover;background-position:72% 12%}
+ .footer-newsletter h1,.footer-newsletter form{grid-column:1/-1 !important}
+ .footer-logos img,.footer-logos img:last-child{height:130px}
+ .about-sec{padding-top:132px !important}
+ .about-img-top,.about-img-bottom{height:480px}
+ .form-page-sec{padding-top:132px}
+ .form-img-top{height:560px}.form-img-bottom{height:340px}.contact-img{height:520px}
+ .contact-lines-sec{padding-top:24vh}
+ .call-fab{width:44px;height:44px}
+}
