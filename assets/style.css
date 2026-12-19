@@ -522,3 +522,4 @@ form.judy-form .btn[type=submit]:hover{background:var(--light)}
 .footer-legal{margin-top:-34px;z-index:2}
 .theme-white form.judy-form .btn[type=submit]{background:var(--accent);color:#fff;border-color:var(--accent)}
 @media(max-width:767px){.main-nav{z-index:60}}
+.landing-hero form.judy-form .btn[type=submit]{background:var(--accent);color:#fff;border-color:var(--accent)}
