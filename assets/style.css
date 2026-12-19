@@ -1175,3 +1175,190 @@ form.judy-form .btn[type=submit]{height:calc(3.7vw + 17px);
  .home-bio .bio-text,.footer-legal .fe>*:nth-child(2),
  .footer-legal .fe>*:nth-child(4){grid-column:1/-1 !important}
 }
+
+/* ===== Fix round 7 Dec 19 2026: seventh 1920x959 side-by-side ===== */
+/* Header: ~97px bar, ~170px logo, nav right/up/smaller, CTA 175 + 220 underline */
+.header-inner{padding:calc(.55vw + 6px) var(--gutter) calc(.6vw + 6px)}
+.logo-name{font-size:calc(1.05vw + 20px);line-height:1.1}
+.logo-sub{font-size:calc(.42vw + 9px);line-height:1.15}
+.main-nav{gap:1.35vw;transform:translateY(-7px)}
+.main-nav a{font-size:calc(.3vw + 12px)}
+.main-nav a.header-cta{font-size:calc(.55vw + 12px);margin-left:1vw;
+ padding:.15rem 0 .3rem;transform:translateY(-8px)}
+.main-nav a.header-cta::after{left:calc(-1.17vw);right:calc(-1.17vw);bottom:-2px}
+
+/* (required): smaller, lighter, sitewide */
+.field .req{font-size:.78em;opacity:.55;color:inherit}
+
+/* Newsletter: heading 604 wide/lower, form back left, portrait zoomed up
+   (head level with heading, hand cropped out), foliage darker,
+   vertical compressed ~170, Subscribe centered */
+.footer-newsletter{background-size:120% auto;background-position:100% -80px;
+ padding-top:calc(4.9vw + 26px);padding-bottom:calc(2.6vw + 16px);
+ border-top-left-radius:50% calc(1.9vw + 8px);
+ border-top-right-radius:50% calc(1.9vw + 8px);
+ margin-top:calc(-1.9vw - 8px)}
+.footer-newsletter .bg-overlay{background:linear-gradient(rgba(0,0,0,.16),rgba(0,0,0,.04)) !important}
+.footer-newsletter h1,.footer-newsletter form{transform:none}
+.footer-newsletter h1{font-size:calc(3.05vw + 4.5px);margin-bottom:20px}
+.footer-newsletter form.judy-form .field{margin-bottom:18px}
+.footer-newsletter form.judy-form .field label,
+.footer-newsletter form.judy-form .name-row label{line-height:1.35;margin-bottom:4px}
+.footer-newsletter form input[type=text],.footer-newsletter form input[type=email]{
+ padding:6px 2px;line-height:1.4}
+.footer-newsletter form .btn[type=submit]{display:flex;margin:14px auto 0}
+
+/* Footer: ~900 tall, REBNY subtitle legible on dark box, legal panel
+   409 tall / 4 wider lines, contact wider/smaller type/one-line address,
+   Fair Housing 172 + right, socials left 35, skyline less compressed */
+.footer-legal{padding:calc(5.2vw + 28px) 0 calc(4.4vw + 24px);
+ background-position:center 32%}
+.footer-legal .fe{row-gap:calc(2vw + 12px)}
+.legal-text{min-height:calc(19vw + 44px);
+ padding:calc(2.2vw + 10px) calc(1.1vw + 6px);
+ font-size:calc(.5vw + 9px);line-height:2}
+.footer-logos img:first-child{background:#2b2b2e;
+ padding:calc(.3vw + 2px) calc(.6vw + 3px)}
+.footer-legal .fe>*:nth-child(4){margin-left:calc(-1.2vw)}
+.footer-legal .center{margin-left:calc(1.5vw)}
+.footer-legal .center a{font-size:calc(.45vw + 10px)}
+.footer-contact{min-height:calc(11.5vw + 80px);
+ padding:calc(1.4vw + 8px) calc(1.2vw + 8px)}
+.footer-contact p{font-size:calc(.38vw + 8px);line-height:1.7}
+.socials{margin-right:calc(2.9vw + 4px)}
+
+/* HOME hero: ~807 tall, box -15 wide/-10 tall/up 26, lines up,
+   darker overlay, Subscribe up 23, Fair Housing up 19 */
+body:not(.no-header) main>section.hero:first-child{padding-top:calc(2.4vw + 14px)}
+.hero{min-height:calc(39.5vw + 40px);padding-bottom:calc(2.9vw + 16px)}
+.hero .bg-overlay{background:rgba(0,0,0,.5) !important}
+.hero-content{width:min(calc(38.4vw),94vw)}
+.hero-box{min-height:calc(23vw + 44px);padding:calc(1.7vw + 8px) calc(1.3vw + 8px)}
+.hero-box h2{font-size:calc(4.85vw + 12px);line-height:1.26}
+.hero-box h2 .hero-line-mid{line-height:1.32}
+.hero .btn{margin-top:calc(.9vw + 6px)}
+.hero .fair{margin-top:calc(1.15vw + 6px)}
+
+/* Home intro: wider text (body 5 lines), photo -26 wide / right 37,
+   Contact button 77 tall */
+.home-bio .bio-text{grid-column:4/16 !important;padding-right:2vw}
+.bio-text h3{font-size:calc(1.4vw + 10px)}
+.bio-text p{font-size:calc(.66vw + 8.5px);line-height:1.75}
+.bio-img{width:calc(100% - 1.35vw);margin-left:-.25vw}
+.bio-cta .btn{height:calc(3.2vw + 15px)}
+
+/* Waves deeper sitewide (as-seen top+bottom, testimonials) */
+.curve{height:calc(2.9vw + 14px)}
+.sec-divider{padding-bottom:calc(2.9vw + 54px)}
+.sec-small.sec-divider{padding-bottom:calc(3.3vmax + 2.9vw + 40px)}
+.sec-medium.sec-divider{padding-bottom:calc(6.6vmax + 2.9vw + 40px)}
+
+/* As seen in: band +85, heading larger/lower, logo rows lower */
+.as-seen{padding-top:calc(5.2vw + 24px);padding-bottom:calc(4.4vw + 34px)}
+.logos{grid-auto-rows:2.35vw}
+.as-seen-title{font-size:calc(2.9vw + 10px);margin-top:1.6vw}
+
+/* Press: paragraph narrower, Explore 446x76, text smaller */
+.press-head p{font-size:calc(.66vw + 7px);padding:0 2vw}
+.press-images .btn-wide{width:calc(20.4vw + 54px);height:calc(3.25vw + 14px);
+ font-size:calc(.6vw + 11px)}
+
+/* Testimonials: cards -45 tall, wider text column, arrows shorter */
+.testimonial{padding:calc(1.2vw + 6px) calc(1.05vw + 6px) calc(.8vw + 6px)}
+.testimonial h2{font-size:calc(1.35vw + 5px);line-height:1.45}
+.testimonial .who{margin-top:18px}
+.testimonial .btn{margin-top:8px}
+.testimonials-sec .carousel-arrows svg{width:calc(1.05vw + 7px)}
+
+/* Blog summary: titles wider wrap, Read more 440x82 / gap smaller,
+   chevrons larger/bolder */
+.summary-carousel .blog-card h3{font-size:1.28rem;text-wrap:pretty}
+.thoughts-sec .btn-wide{height:calc(3.3vw + 18px);
+ font-size:calc(.6vw + 11px);margin-top:calc(1.4vw + 10px)}
+.thoughts-sec .carousel-arrows svg{width:22px;height:22px;
+ stroke:currentColor;stroke-width:.8}
+
+/* Instagram: grid right 35, tiles 367x550, See more right 75 */
+.ig-grid{transform:translateX(calc(1.6vw + 4px))}
+.ig-grid img{aspect-ratio:2/3}
+.ig-sec .btn{transform:translateX(calc(3.4vw + 10px))}
+
+/* ABOUT: heading smaller/up 33, first photo up 103 (gap 114),
+   text columns wider, portraits narrower/taller/more zoomed,
+   right paragraph gaps looser */
+.about-sec{padding-top:calc(3.6vw + 18px) !important}
+.about-title{font-size:calc(2.45vw + 14px)}
+.about-sec .fe>.about-text{margin-left:-1.6vw;width:calc(100% + 1.6vw)}
+.about-img-top{margin-top:calc(-8.5vw - 10px);width:101%;margin-left:0;
+ height:calc(40.5vw + 34px);object-position:center 30%}
+.about-img-bottom{width:101.5%;margin-left:0;
+ height:calc(45vw + 38px);object-position:center 36%}
+.about-sec .fe>.about-text:last-child p{margin-bottom:2.3em}
+
+/* FORM PAGES: content top ~292/306, tighter fields (label-to-underline
+   ~70), textarea ~123, chips 3+1 at 1920 + shorter, Submit 119x64 */
+body:not(.no-header) main>section.form-page-sec:first-child{
+ padding-top:calc(9.4vw + 14px)}
+.form-col{padding-top:14px}
+form.judy-form .field{margin-bottom:calc(1.1vw + 10px)}
+form.judy-form .field label,form.judy-form .field legend,
+form.judy-form .name-row label{line-height:1.35;margin-bottom:4px}
+form.judy-form input[type=text],form.judy-form input[type=email],
+form.judy-form input[type=tel],form.judy-form textarea,form.judy-form select{
+ padding:7px 0;line-height:1.4}
+form.judy-form textarea{height:calc(4.2vw + 12px);min-height:calc(4.2vw + 12px)}
+form[data-form-type="seller-inquiry"] .choices{max-width:none}
+.choice{padding:calc(.28vw + 3px) calc(.6vw + 6px);
+ font-size:calc(.32vw + 10.5px);line-height:1.45}
+form.judy-form .btn[type=submit]{height:calc(2.7vw + 12px);
+ min-width:calc(4.6vw + 31px);padding:0 calc(1.2vw + 8px);
+ font-size:calc(.55vw + 11px)}
+.footer-newsletter form .btn[type=submit]{height:calc(2.2vw + 19px);
+ min-width:132px;padding:0;font-size:calc(.35vw + 13px)}
+/* Sellers image crops zoomed to original framing */
+.form-page-sec:has(form[data-form-type="seller-inquiry"]) .form-img-top{
+ object-view-box:inset(10% 16% 18% 16%)}
+.form-page-sec:has(form[data-form-type="seller-inquiry"]) .form-img-bottom{
+ aspect-ratio:4/3.7;object-view-box:inset(14% 12% 14% 12%)}
+/* Contact lines lower, black gap below ~117, wavy divider above */
+.contact-lines-sec{padding-top:calc(26vw + 90px);
+ padding-bottom:calc(2.2vw + 28px)}
+.contact-lines-sec::before{content:"";position:absolute;
+ top:calc(1vw + 8px);left:0;width:100%;height:calc(2.4vw + 18px);
+ border:0;border-radius:0;opacity:.8;pointer-events:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0,32 Q360,2 720,32 T1440,32' fill='none' stroke='%23ffffff' stroke-width='1.5'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+
+@media(max-width:1100px){
+ .main-nav{gap:14px}
+ .main-nav a{font-size:.95rem}
+ .main-nav a.header-cta{font-size:1.15rem}
+}
+@media(max-width:767px){
+ .header-inner{padding:16px 6vw 18px}
+ .logo-name{font-size:1.5rem}
+ .logo-sub{font-size:.95rem}
+ .main-nav{transform:none}
+ .main-nav a.header-cta{transform:none}
+ .main-nav a.header-cta::after{left:0;right:0}
+ .footer-newsletter{background-size:cover;background-position:72% 12%;
+  padding-top:64px;padding-bottom:56px;margin-top:-24px;
+  border-top-left-radius:50% 24px;border-top-right-radius:50% 24px}
+ .footer-newsletter h1{font-size:clamp(30px,8vw,44px)}
+ .legal-text{min-height:0}
+ .footer-legal .fe>*:nth-child(4){margin-left:0}
+ .footer-legal .center{margin-left:0}
+ .socials{margin-right:0}
+ .hero{min-height:640px}
+ .hero-content{width:94vw}
+ .home-bio .bio-text{grid-column:1/-1 !important;padding-right:0}
+ .bio-img{width:100%;margin-left:0}
+ .ig-grid{transform:none}
+ .ig-sec .btn{transform:none}
+ .about-sec{padding-top:56px !important}
+ .about-title{font-size:clamp(34px,9vw,48px)}
+ .about-sec .fe>.about-text{margin-left:0;width:100%}
+ .about-img-top{margin-top:0;width:100%;height:560px}
+ .about-img-bottom{width:100%;height:600px}
+ body:not(.no-header) main>section.form-page-sec:first-child{padding-top:48px}
+ .form-col{padding-top:0}
+}
