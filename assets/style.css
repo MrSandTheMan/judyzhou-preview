@@ -1554,3 +1554,34 @@ form[data-form-type="seller-inquiry"] .choices{flex-wrap:nowrap}
  .form-page-sec form.judy-form .btn[type=submit]{height:48px}
  .contact-lines-sec{padding-top:34vh}
 }
+
+/* Round 8 QA blockers: as-seen title area, mobile fluid-value floors */
+.as-seen-title{grid-area:1/11/3/17 !important}
+@media(max-width:767px){
+ .press-head .fe>div{grid-column:1/-1 !important}
+ .logos{grid-auto-rows:auto}
+ .as-seen-title{grid-area:auto !important;grid-column:1/-1 !important}
+ .footer-newsletter form .btn[type=submit]{width:min(240px,100%);height:48px;
+  font-size:1rem}
+ .hero .btn{width:min(300px,92vw);height:52px;font-size:1.05rem}
+ .bio-cta .btn{width:min(340px,100%);height:52px;font-size:1.05rem}
+ .press-images .btn-wide,.thoughts-sec .btn-wide{width:min(360px,100%);
+  height:52px;font-size:1.05rem}
+ .ig-sec .btn{width:min(360px,94vw);height:52px;font-size:1.05rem}
+ .testimonials-sec .carousel-arrows button{width:44px;height:44px}
+ form.judy-form .field label,form.judy-form .field legend,
+ form.judy-form .name-row label,
+ .footer-newsletter form.judy-form .field label,
+ .footer-newsletter form.judy-form .name-row label{font-size:1rem}
+ form.judy-form input[type=text],form.judy-form input[type=email],
+ form.judy-form input[type=tel],form.judy-form textarea,form.judy-form select,
+ .footer-newsletter form input[type=text],
+ .footer-newsletter form input[type=email]{font-size:1rem}
+ .form-col h2{font-size:1.9rem}
+ .form-col .large{font-size:1.05rem}
+ .about-text .large{font-size:1.05rem;line-height:1.8}
+ .legal-text{font-size:.85rem;line-height:1.7}
+ .footer-contact p{font-size:.95rem}
+ .bio-text p{font-size:1.05rem;line-height:1.8}
+ .testimonial h2{font-size:1.25rem;line-height:1.5}
+}
