@@ -516,3 +516,9 @@ form.judy-form .btn[type=submit]:hover{background:var(--light)}
  .contact-lines-sec{padding-top:60vh}
  .call-fab{width:48px;height:48px}
 }
+/* Fix round 2 QA blockers: curve wedges, mobile nav anchor, white-section submit */
+.site-header{position:relative;z-index:50}
+.footer-newsletter{margin-top:-34px;z-index:2}
+.footer-legal{margin-top:-34px;z-index:2}
+.theme-white form.judy-form .btn[type=submit]{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media(max-width:767px){.main-nav{z-index:60}}
