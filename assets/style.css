@@ -1951,3 +1951,116 @@ body:not(.no-header) main>section.hero:first-child{padding-top:calc(2.6vw + 14px
  .form-page-sec:has(form[data-form-type="seller-inquiry"]) .form-img-bottom{
   aspect-ratio:3/2;object-view-box:none}
 }
+
+/* ===== Fix round 12 Dec 19 2026: twelfth side-by-side, halfway
+   corrections on oscillating sizes ===== */
+/* SHARED footer: legal box darker so it reads as an inset box on the
+   skyline; REBNY/EHO logos halfway back up; Fair Housing nudged to
+   original spacing above the contact box */
+.legal-text{background:rgba(0,0,0,.8)}
+.footer-logos img:first-child{width:min(202px,10.5vw);
+ height:calc(2.85vw + 12px)}
+.footer-logos img:last-child{width:min(202px,10.5vw)}
+.footer-legal .center{margin:0 0 calc(1.2vw + 10px)}
+
+/* Newsletter: labels halfway up, Subscribe halfway down */
+.footer-newsletter form.judy-form .field label,
+.footer-newsletter form.judy-form .name-row label{
+ font-size:calc(.33vw + 6.3px);font-weight:400}
+.footer-newsletter form .btn[type=submit]{width:calc(5.3vw + 30px);
+ height:calc(2vw + 15px);font-size:calc(.34vw + 11px)}
+
+/* HOME intro: heading partway back up so the break lands after
+   "broker" at 1920/1364; body measure narrowed for a clear gap
+   before the photo */
+.bio-text h3{font-size:calc(1.45vw + 2.5px);max-width:94%}
+.bio-text p{max-width:calc(100% - 2.2vw)}
+
+/* Press & Media heading and press logos smaller */
+.press-head h1{font-size:calc(2.3vw + 8px)}
+.logos img{width:80%}
+
+/* Testimonials: shorter cards, equal heights via stretch + flex,
+   smaller quote type/padding so the first card loses its extra line */
+.testimonials-sec .carousel-track{align-items:stretch}
+.testimonials-sec .carousel .slide{display:flex}
+.testimonial{flex:1;display:flex;flex-direction:column;
+ padding:calc(1.1vw + 7px) calc(1.4vw + 8px) calc(1vw + 7px)}
+.testimonial h2{font-size:calc(1.12vw + 5px);line-height:1.45}
+.testimonial .who{margin-top:auto;padding-top:18px}
+
+/* Blog summary: titles/dates halfway back up; Read more articles
+   overlap of the date line matched to the original */
+.summary-carousel .blog-card h3{font-size:calc(.3vw + 8.7px)}
+.summary-carousel .blog-card .date{font-size:calc(.28vw + 7.2px)}
+.thoughts-sec p.center{margin-top:calc(-.45vw - 4px)}
+
+/* ABOUT: top-right photo narrower (less sofa/window, right edge
+   pulled in); body type/leading partway up and first column measure
+   narrowed for the 6-line paragraph with short final line */
+.about-img-top{width:88%;margin-left:0}
+.about-text .large{font-size:calc(.61vw + 6px);line-height:2.18}
+.about-sec .fe>.about-text:nth-child(3){padding-right:2.4vw}
+.about-sec .fe>.about-text:last-child .large{line-height:2.05}
+
+/* FORM PAGES (sellers pattern, buyers/contact too): labels halfway
+   up, textarea halfway shorter, chips smaller, Submit larger with
+   light gray fill, second image shorter with a smaller gap above */
+.form-col form.judy-form .field label,
+.form-col form.judy-form .field legend,
+.form-col form.judy-form .name-row label{
+ font-size:calc(.47vw + 7px);font-weight:400}
+.form-col form.judy-form input[type=text],
+.form-col form.judy-form input[type=email],
+.form-col form.judy-form input[type=tel],
+.form-col form.judy-form textarea,
+.form-col form.judy-form select{font-size:calc(.47vw + 7px)}
+.form-col form.judy-form textarea{height:calc(4.3vw + 15px);
+ min-height:calc(4.3vw + 15px)}
+.form-col .choice{padding:0 4px;font-size:calc(.2vw + 3.6px);
+ line-height:1.15}
+.form-col form.judy-form .btn[type=submit]{
+ height:calc(1.95vw + 10px);min-width:calc(3vw + 24px);
+ background:#d8d8d8;color:#111;border-color:#d8d8d8}
+.form-images{gap:calc(.9vw + 8px)}
+.form-img-bottom{aspect-ratio:4/2.85}
+.form-page-sec:has(form[data-form-type="seller-inquiry"]) .form-img-bottom{
+ aspect-ratio:4/2.7;object-view-box:inset(10% 8% 10% 8%)}
+
+@media(max-width:767px){
+ .footer-logos img:first-child{width:202px;height:auto}
+ .footer-logos img:last-child{width:202px}
+ .footer-legal .center{margin-bottom:18px}
+ .footer-newsletter form.judy-form .field label,
+ .footer-newsletter form.judy-form .name-row label{font-size:1rem}
+ .footer-newsletter form .btn[type=submit]{width:min(240px,100%);
+  height:48px;font-size:1rem}
+ .bio-text h3{font-size:1.5rem;max-width:none}
+ .bio-text p{max-width:none}
+ .press-head h1{font-size:2rem}
+ .logos img{width:100%}
+ .testimonial{padding:40px 26px 36px}
+ .testimonial h2{font-size:1.25rem}
+ .summary-carousel .blog-card h3{font-size:1.12rem}
+ .summary-carousel .blog-card .date{font-size:.9rem}
+ .thoughts-sec p.center{margin-top:16px}
+ .about-img-top{width:100%}
+ .about-text .large{font-size:1.05rem;line-height:1.8}
+ .about-sec .fe>.about-text:nth-child(3){padding-right:0}
+ .about-sec .fe>.about-text:last-child .large{line-height:1.8}
+ .form-col form.judy-form .field label,
+ .form-col form.judy-form .field legend,
+ .form-col form.judy-form .name-row label{font-size:1rem}
+ .form-col form.judy-form input[type=text],
+ .form-col form.judy-form input[type=email],
+ .form-col form.judy-form input[type=tel],
+ .form-col form.judy-form textarea,
+ .form-col form.judy-form select{font-size:1rem}
+ .form-col form.judy-form textarea{height:120px;min-height:120px}
+ .form-col .choice{padding:6px 12px;font-size:.85rem}
+ .form-col form.judy-form .btn[type=submit]{height:48px;
+  min-width:120px;padding:0 24px;font-size:1rem}
+ .form-img-bottom{aspect-ratio:3/2}
+ .form-page-sec:has(form[data-form-type="seller-inquiry"]) .form-img-bottom{
+  aspect-ratio:3/2;object-view-box:none}
+}
