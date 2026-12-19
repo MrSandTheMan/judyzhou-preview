@@ -1703,3 +1703,16 @@ form.judy-form textarea{height:calc(4.6vw + 18px);
  .form-page-sec:has(form[data-form-type="seller-inquiry"]) .form-img-top{
   aspect-ratio:3/4}
 }
+
+/* Round 9 QA blockers: mobile fluid-value floors */
+@media(max-width:767px){
+ .logos{grid-auto-rows:auto}
+ .bio-text h3{font-size:1.5rem}
+ .bio-text p{font-size:1.05rem;line-height:1.8}
+ .legal-text{font-size:.85rem;line-height:1.7}
+ .press-head p{font-size:1.05rem}
+ .summary-carousel .blog-card h3{font-size:1.12rem}
+ .as-seen-title{font-size:1.6rem}
+ body:not(.no-header) main>section.hero:first-child{padding-top:56px}
+ .hero{padding-bottom:56px}
+}
