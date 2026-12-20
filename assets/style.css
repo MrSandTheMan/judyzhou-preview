@@ -2064,3 +2064,12 @@ body:not(.no-header) main>section.hero:first-child{padding-top:calc(2.6vw + 14px
  .form-page-sec:has(form[data-form-type="seller-inquiry"]) .form-img-bottom{
   aspect-ratio:3/2;object-view-box:none}
 }
+
+/* Round 12 QA blockers: heading measure full column so break after
+   "broker" holds at 1920 and 1364; testimonial button centered,
+   not stretched full card width */
+.bio-text h3{max-width:100%}
+.testimonial .btn{align-self:center}
+@media(max-width:767px){
+ .bio-text h3{max-width:none}
+}
