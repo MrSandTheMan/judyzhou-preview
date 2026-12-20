@@ -2184,3 +2184,111 @@ body:not(.no-header) main>section.hero:first-child{padding-top:calc(2.6vw + 14px
  .contact-lines-sec{padding-top:34vh}
  .contact-lines h4,.contact-lines p.large{font-size:1.05rem}
 }
+
+/* ===== Fix round 14 Dec 19 2026: fourteenth side-by-side ===== */
+/* SHARED FOOTER: pronounced curve into skyline, taller footer,
+   logo column widened so REBNY/EHO render larger */
+.footer-newsletter .curve{height:calc(4.8vw + 20px)}
+.footer-newsletter.sec-divider{padding-bottom:calc(4.8vw + 74px)}
+.footer-legal{padding:calc(10vw + 46px) 0 calc(9.2vw + 42px)}
+.footer-legal .footer-logos{grid-column:16/20 !important}
+.footer-logos img:first-child{width:min(238px,12.4vw);
+ height:calc(3.3vw + 14px)}
+.footer-logos img:last-child{width:min(238px,12.4vw)}
+
+/* HOME: more white below hero / above bio, buttons lower */
+.hero{min-height:calc(40.5vw + 58px);
+ padding-bottom:calc(3.6vw + 24px)}
+.hero .btn{margin-top:calc(1.2vw + 10px)}
+.hero .fair{margin-top:calc(1.3vw + 10px)}
+.home-bio.sec-medium{padding-top:calc(5.2vw + 30px)}
+
+/* Testimonials: third card extends lower, names/links stagger */
+.testimonials-sec .carousel-track{align-items:flex-start}
+.testimonials-sec .carousel .slide{display:block}
+.testimonial{height:auto}
+.testimonials-sec .slide:nth-child(3) .testimonial{
+ padding-bottom:calc(2.6vw + 16px)}
+.testimonials-sec .slide:nth-child(3) .testimonial .who{
+ margin-top:calc(1.6vw + 14px)}
+
+/* Blog: Read more overlaps middle date like original */
+.thoughts-sec p.center{margin-top:calc(-1.5vw - 10px);
+ position:relative;z-index:3}
+
+/* ABOUT: large paragraph gaps, wider column, wider portrait */
+.about-text p{margin-bottom:2.2em}
+.about-sec .fe>.about-text:nth-child(3){padding-right:.4vw}
+.about-sec .fe>.about-text:last-child{grid-column:14/24 !important}
+.about-sec .fe>.about-text:last-child p{margin-bottom:2.2em}
+.about-img-top{width:100%}
+
+/* FORM PAGES: plain radio/checkbox options, no box outlines
+   (sellers radios and buyers checkboxes alike) */
+.form-col .choices{gap:calc(.7vw + 8px) calc(1.1vw + 10px)}
+.form-col .choice{border:0;background:transparent;padding:2px 0;
+ font-size:calc(.34vw + 6px);line-height:1.5;gap:9px}
+.form-col .choice input{width:15px;height:15px}
+.form-col .choice:has(input:checked){background:transparent;
+ border-color:transparent;color:inherit}
+
+/* Sellers bridge photo: zoom out partway, tower off right edge */
+.form-page-sec:has(form[data-form-type="seller-inquiry"]) .form-img-top{
+ object-position:38% 18%;object-view-box:inset(4% 4% 2% 4%)}
+
+/* Contact/newsletter: looser spacing, gentler curve into footer */
+.contact-lines-sec{padding-top:calc(5.4vw + 18px);
+ padding-bottom:calc(4.6vw + 72px)}
+
+@media(max-width:767px){
+ .footer-newsletter .curve{height:54px}
+ .footer-newsletter.sec-divider{padding-bottom:110px}
+ .footer-legal{padding:72px 0 64px}
+ .footer-legal .footer-logos{grid-column:1/-1 !important}
+ .footer-logos img:first-child{width:238px;height:auto}
+ .footer-logos img:last-child{width:238px}
+ .hero{min-height:680px;padding-bottom:56px}
+ .hero .btn{margin-top:28px}
+ .hero .fair{margin-top:22px}
+ .home-bio.sec-medium{padding-top:64px}
+ .testimonials-sec .slide:nth-child(3) .testimonial{
+  padding-bottom:36px}
+ .testimonials-sec .slide:nth-child(3) .testimonial .who{
+  margin-top:22px}
+ .thoughts-sec p.center{margin-top:16px}
+ .about-text p{margin-bottom:1.4em}
+ .about-sec .fe>.about-text:nth-child(3){padding-right:0}
+ .about-sec .fe>.about-text:last-child{grid-column:1/-1 !important}
+ .about-sec .fe>.about-text:last-child p{margin-bottom:1.4em}
+ .about-img-top{width:100%}
+ .form-col .choices{gap:10px 18px}
+ .form-col .choice{padding:4px 0;font-size:.95rem}
+ .form-col .choice input{width:16px;height:16px}
+ .form-page-sec:has(form[data-form-type="seller-inquiry"])
+  .form-img-top{object-view-box:none;object-position:center 18%}
+ .contact-lines-sec{padding-top:64px;padding-bottom:110px}
+}
+
+/* Round 14 QA blocker fixes (Mikasa): footer curve via radius on
+   skyline section (no curve element in newsletter), testimonial
+   slide IS the card, plain choice inputs made visible */
+.footer-legal{margin-top:calc(-4.8vw - 20px);
+ border-top-left-radius:50% calc(4.8vw + 20px);
+ border-top-right-radius:50% calc(4.8vw + 20px)}
+.testimonials-sec .slide:nth-child(3).testimonial{
+ padding-bottom:calc(2.6vw + 16px)}
+.testimonials-sec .slide:nth-child(3) .who{
+ margin-top:calc(1.6vw + 14px)}
+.form-col .choice{font-size:calc(.3vw + 5px);gap:7px}
+.form-col .choices{column-gap:calc(.6vw + 6px)}
+.form-col .choice input{position:static;opacity:1;flex:none;
+ accent-color:currentColor}
+@media(max-width:767px){
+ .footer-legal{margin-top:-54px;
+  border-top-left-radius:50% 54px;border-top-right-radius:50% 54px}
+ .testimonials-sec .slide:nth-child(3).testimonial{
+  padding-bottom:36px}
+ .testimonials-sec .slide:nth-child(3) .who{margin-top:22px}
+ .form-col .choice{padding:11px 0;font-size:.95rem;gap:9px}
+ .form-col .choices{column-gap:18px}
+}
