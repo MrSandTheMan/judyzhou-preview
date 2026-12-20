@@ -2073,3 +2073,114 @@ body:not(.no-header) main>section.hero:first-child{padding-top:calc(2.6vw + 14px
 @media(max-width:767px){
  .bio-text h3{max-width:none}
 }
+
+/* ===== Fix round 13 Dec 19 2026: final polish, thirteenth
+   side-by-side, small halfway corrections ===== */
+/* SHARED footer: REBNY/EHO logos larger, legal wrap matched */
+.footer-logos img:first-child{width:min(214px,11.15vw);
+ height:calc(3vw + 13px)}
+.footer-logos img:last-child{width:min(214px,11.15vw)}
+.legal-text{font-size:calc(.33vw + 6.4px);
+ padding:calc(1.6vw + 10px) calc(1.4vw + 9px)}
+
+/* Newsletter: label-to-field gap loosened, Subscribe paler */
+.footer-newsletter form.judy-form .field label,
+.footer-newsletter form.judy-form .name-row label{
+ margin-bottom:calc(.35vw + 5px)}
+.footer-newsletter form .btn[type=submit]{background:#b8b5b0}
+
+/* HOME intro: heading measure narrowed so break lands after
+   "broker"; body gutter before photo; Contact lower; section
+   taller in content, less empty white below before black band */
+.bio-text h3{max-width:92%}
+.bio-text p{max-width:calc(100% - 3.4vw)}
+.home-bio .bio-text{min-height:calc(28.6vw + 62px)}
+.bio-cta{padding-top:calc(1.8vw + 12px)}
+.home-bio.sec-medium.sec-divider{padding-bottom:calc(3.4vw + 44px)}
+
+/* As seen in logos enlarged/spread; Press heading + intro larger */
+.logos img{width:92%}
+.press-head h1{font-size:calc(2.5vw + 8.5px)}
+.press-head p{font-size:calc(.56vw + 6.8px);padding:0 2.5vw}
+
+/* Testimonials: natural heights like original (third card taller,
+   names/links staggered), wider quote measure, less compact */
+.testimonials-sec .carousel-track{align-items:flex-start}
+.testimonials-sec .carousel .slide{display:block}
+.testimonial{flex:none;display:block;height:auto;
+ padding:calc(1.25vw + 8px) calc(1.15vw + 7px) calc(1.1vw + 8px)}
+.testimonial h2{font-size:calc(1.16vw + 5px)}
+.testimonial .who{margin-top:calc(.8vw + 8px);padding-top:0}
+.testimonial .btn{align-self:auto}
+
+/* Blog: Read more pulled up to overlap the date like original */
+.thoughts-sec p.center{margin-top:calc(-.85vw - 6px)}
+
+/* Instagram: play triangles smaller, original prominence */
+.ig-play{width:52px;height:52px;opacity:.92}
+.ig-play svg{width:46px;height:46px}
+
+/* ABOUT: first photo/column widened partway, first paragraph
+   measure toward original wrap, section gap compressed */
+.about-img-top{width:93%}
+.about-sec .fe>.about-text:nth-child(3){padding-right:1.1vw}
+.about-sec .fe{row-gap:calc(1.7vw + 12px)}
+
+/* FORM PAGES (sellers pattern, buyers/contact too): heading
+   smaller, Name gap loosened, First/Last split shifted left,
+   chips smaller, Submit white + slightly larger, black gap
+   below second image compressed, contact text matched */
+.form-col h2{font-size:calc(2.35vw + 8px)}
+.form-col form.judy-form .field label,
+.form-col form.judy-form .field legend,
+.form-col form.judy-form .name-row label{
+ margin-bottom:calc(.35vw + 5px)}
+.form-col .name-row{grid-template-columns:.94fr 1.06fr;gap:12px}
+.form-col .choices{gap:4px}
+.form-col .choice{padding:0 3px;font-size:calc(.18vw + 3.4px)}
+.form-col .choice input{width:12px;height:12px}
+.form-col form.judy-form .btn[type=submit]{
+ height:calc(2.05vw + 11px);min-width:calc(3.2vw + 26px);
+ background:#fff;color:#111;border-color:#fff}
+.form-page-sec{padding-bottom:calc(3vw + 24px)}
+.contact-lines-sec{padding-top:calc(4vw + 10px)}
+.contact-lines h4,.contact-lines p.large{
+ font-size:calc(.46vw + 8.5px);font-weight:400}
+.contact-lines strong{font-weight:600}
+
+@media(max-width:767px){
+ .footer-logos img:first-child{width:214px;height:auto}
+ .footer-logos img:last-child{width:214px}
+ .legal-text{font-size:.85rem;padding:24px 22px}
+ .footer-newsletter form.judy-form .field label,
+ .footer-newsletter form.judy-form .name-row label{margin-bottom:6px}
+ .bio-text h3{max-width:none}
+ .bio-text p{max-width:none}
+ .home-bio .bio-text{min-height:0}
+ .bio-cta{padding-top:0}
+ .home-bio.sec-medium.sec-divider{padding-bottom:72px}
+ .logos img{width:100%}
+ .press-head h1{font-size:2rem}
+ .press-head p{font-size:1.05rem;padding:0}
+ .testimonial{padding:40px 26px 36px}
+ .testimonial h2{font-size:1.25rem}
+ .thoughts-sec p.center{margin-top:16px}
+ .ig-play{width:44px;height:44px}
+ .ig-play svg{width:38px;height:38px}
+ .about-img-top{width:100%}
+ .about-sec .fe>.about-text:nth-child(3){padding-right:0}
+ .about-sec .fe{row-gap:40px}
+ .form-col h2{font-size:1.9rem}
+ .form-col form.judy-form .field label,
+ .form-col form.judy-form .field legend,
+ .form-col form.judy-form .name-row label{margin-bottom:6px}
+ .form-col .name-row{grid-template-columns:1fr 1fr;gap:16px}
+ .form-col .choices{gap:8px}
+ .form-col .choice{padding:6px 12px;font-size:.85rem}
+ .form-col .choice input{width:15px;height:15px}
+ .form-col form.judy-form .btn[type=submit]{height:48px;
+  min-width:120px}
+ .form-page-sec{padding-bottom:48px}
+ .contact-lines-sec{padding-top:34vh}
+ .contact-lines h4,.contact-lines p.large{font-size:1.05rem}
+}
